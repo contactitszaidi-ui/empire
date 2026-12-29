@@ -1,3 +1,76 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0d12"><meta name="description" content="EMPIRE — Build. Control. Scale. One command center for the products you build."><title>EMPIRE — Build. Control. Scale.</title><link rel="stylesheet" href="style.css"></head>
-<body><aside class="sidebar"><div class="brand"><span class="brand-icon">⌘</span><div class="brand-word">EMPIRE<small>CREATOR COMMAND CENTER</small></div></div><div class="workspace"><div class="ws-icon">Z</div><div><b>Zaidi's workspace</b><small>Free workspace</small></div><span>⌄</span></div><label class="nav-label">WORKSPACE</label><nav><button class="active" data-page="overview">▦ <span>Overview</span></button><button data-page="feedback">▤ <span>Feedback inbox</span><i>12</i></button><button data-page="monitor">◉ <span>Site monitor</span></button><button data-page="analytics">⌁ <span>Product analytics</span></button><button data-page="support">✧ <span>AI support</span></button><button data-page="releases">▧ <span>Release notes</span></button></nav><div class="project-label">YOUR PROJECTS <button id="sideAdd">＋</button></div><div id="projectNav"></div><div class="side-bottom"><div class="upgrade"><span>✦</span><b>Build better, faster.</b><p>Bring every product signal into one place.</p><button id="integrations">Explore integrations ↗</button></div><button class="settings">⚙ <span>Settings</span></button><div class="user"><div class="ws-icon">AZ</div><div><b>Its Zaidi</b><small>Workspace owner</small></div><span>⌄</span></div></div></aside><main><header><div class="crumb">Workspace <span>/</span> <b id="crumb">Overview</b></div><div class="top-right"><input id="search" placeholder="⌕  Search workspace"><button id="notifications">♧</button><div class="avatar">AZ</div></div></header><section class="content"><div class="welcome"><div><div class="eyebrow"><span></span> YOUR COMMAND CENTER</div><h1 id="heading">Good afternoon, Zaidi.</h1><p id="subheading">Everything you build, running in one place. Here's your product pulse.</p></div><button class="primary" id="addProject">＋ Add a project</button></div><div class="stats"><article class="stat"><div class="stat-top">Projects tracked <span class="stat-icon blue">◈</span></div><strong id="projectCount">3</strong><small>Across your workspace</small></article><article class="stat"><div class="stat-top">Uptime overview <span class="stat-icon green">◉</span></div><strong>99.96%</strong><small><em>↗ 0.04%</em> from last week</small></article><article class="stat"><div class="stat-top">Active users <span class="stat-icon purple">♙</span></div><strong>2,840</strong><small><em>↗ 12.8%</em> this month</small></article><article class="stat"><div class="stat-top">Open feedback <span class="stat-icon orange">▤</span></div><strong>12</strong><small><i>3 high priority</i> need a look</small></article></div><div class="grid"><article class="panel"><div class="panel-head"><div><h2>Your projects</h2><p>Monitor the products you're building.</p></div><button class="link" id="addProject2">Add new ＋</button></div><div class="table-head"><span>PROJECT</span><span>TYPE</span><span>STATUS</span><span></span></div><div id="projects"></div><div class="panel-foot"><span id="projectFoot">Showing 3 projects</span><button>View all projects ↗</button></div></article><article class="panel pulse"><div class="panel-head"><div><h2>Product pulse</h2><p>Signals from your workspace</p></div><span class="period">7 days⌄</span></div><div class="pulse-number">18,294 <em>↗ 8.2%</em><small>Events received <span>vs previous week</span></small></div><div class="chart"><div class="y-labels"><span>5k</span><span>3k</span><span>1k</span><span>0</span></div><svg viewBox="0 0 450 145" preserveAspectRatio="none"><defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#927cff" stop-opacity=".3"/><stop offset="1" stop-color="#927cff" stop-opacity="0"/></linearGradient></defs><path d="M0 115 C25 110 30 75 60 85 S95 115 125 72 S155 70 185 58 S220 90 250 52 S285 70 310 42 S345 62 370 25 S410 55 450 12 L450 145 L0 145Z" fill="url(#fill)"/><path d="M0 115 C25 110 30 75 60 85 S95 115 125 72 S155 70 185 58 S220 90 250 52 S285 70 310 42 S345 62 370 25 S410 55 450 12" fill="none" stroke="#a293ff" stroke-width="2.5"/></svg></div><div class="chart-days"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div><div class="chart-foot"><span>● Product events</span><small>Sample data</small></div></article></div><div class="grid lower"><article class="panel"><div class="panel-head"><div><h2>Feedback inbox</h2><p>What your users are saying</p></div><button class="link" data-page="feedback">Open inbox ↗</button></div><div id="feedback"></div></article><article class="panel"><div class="panel-head"><div><h2>Creator toolkit</h2><p>Tools to keep your products moving</p></div><span class="period">6 modules</span></div><div class="tool" data-page="monitor"><span class="tool-icon green">◉</span><div><b>Site monitor</b><small>Uptime, checks & alerts</small></div><span>↗</span></div><div class="tool" data-page="analytics"><span class="tool-icon purple">⌁</span><div><b>Product analytics</b><small>Understand user behavior</small></div><span>↗</span></div><div class="tool" data-page="support"><span class="tool-icon blue">✧</span><div><b>AI support assistant</b><small>Answer user questions</small></div><span>↗</span></div><div class="tool" data-page="releases"><span class="tool-icon orange">▧</span><div><b>Release notes</b><small>Turn changes into updates</small></div><span>↗</span></div><div class="tool"><span class="tool-icon pink">▤</span><div><b>Feedback collector</b><small>Collect ideas & bug reports</small></div><span>↗</span></div><div class="tool"><span class="tool-icon green">♙</span><div><b>Player insights</b><small>Game-specific analytics</small></div><span>↗</span></div></article></div><footer>EMPIRE <span>·</span> Early MVP <span>·</span> Some dashboard metrics are sample data.</footer></section></main><div class="modal-backdrop" id="modal"><form class="modal" id="projectForm"><button type="button" class="close" id="closeModal">×</button><div class="eyebrow">WORKSPACE SETUP</div><h2>Add a project</h2><p>Bring a game, website, or online service into EMPIRE.</p><label>Project name<input id="name" required placeholder="e.g. My new game"></label><label>Project URL<input id="url" type="url" placeholder="https://example.com"></label><label>Project type<select id="type"><option>Website</option><option>SaaS</option><option>Game</option><option>Mobile app</option><option>Other</option></select></label><button class="primary submit">Add project →</button></form></div><div id="toast"></div><script src="app.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="EMPIRE — Build. Control. Scale. Manage the products you create.">
+  <title>EMPIRE — Build. Control. Scale.</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section id="authScreen" class="auth-screen">
+    <div class="auth-card">
+      <div class="brand auth-brand"><span class="brand-icon">⌘</span><div class="brand-word">EMPIRE<small>BUILD. CONTROL. SCALE.</small></div></div>
+      <div class="eyebrow"><span></span> YOUR COMMAND CENTER</div>
+      <h1>Everything you build.<br><span>One place to manage it.</span></h1>
+      <p>Track your websites, games, apps and SaaS products from one workspace.</p>
+      <button id="googleSignIn" class="google-button"><span class="google-g">G</span> Continue with Google</button>
+      <p class="auth-note">By continuing, you agree to use EMPIRE responsibly.</p>
+      <p id="authError" class="error-message" role="alert"></p>
+    </div>
+  </section>
+
+  <div id="appShell" class="app-shell" hidden>
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">⌘</span><div class="brand-word">EMPIRE<small>CREATOR COMMAND CENTER</small></div></div>
+      <div class="workspace"><div class="ws-icon">E</div><div><b>My workspace</b><small>Personal workspace</small></div></div>
+      <label class="nav-label">WORKSPACE</label>
+      <nav><button class="active" data-page="overview">▦ <span>Overview</span></button></nav>
+      <div class="project-label">YOUR PROJECTS <button id="sideAdd" aria-label="Add project">＋</button></div>
+      <div id="projectNav"></div>
+      <div class="side-bottom">
+        <div class="upgrade"><span>✦</span><b>Build with clarity.</b><p>Keep the products you're building organized in one place.</p></div>
+        <button class="settings" id="signOut">↪ <span>Sign out</span></button>
+        <div class="user"><img id="userAvatar" alt="" src=""><div><b id="userName">Account</b><small id="userEmail"></small></div></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header><div class="crumb">Workspace <span>/</span> <b>Overview</b></div><div class="top-right"><button id="refreshProjects" class="secondary-button">↻ Refresh</button><img id="headerAvatar" class="avatar-img" alt="" src=""></div></header>
+      <section class="content">
+        <div class="welcome"><div><div class="eyebrow"><span></span> YOUR COMMAND CENTER</div><h1 id="heading">Your workspace.</h1><p>Manage the projects you're building. Your data is private to your account.</p></div><button class="primary" id="addProject">＋ Add a project</button></div>
+        <div class="stats">
+          <article class="stat"><div class="stat-top">Your projects <span class="stat-icon blue">◈</span></div><strong id="projectCount">—</strong><small>Saved in your account</small></article>
+          <article class="stat"><div class="stat-top">Websites <span class="stat-icon green">◎</span></div><strong id="websiteCount">—</strong><small>Projects marked as websites</small></article>
+          <article class="stat"><div class="stat-top">Games <span class="stat-icon purple">⌘</span></div><strong id="gameCount">—</strong><small>Projects marked as games</small></article>
+          <article class="stat"><div class="stat-top">Account <span class="stat-icon orange">♙</span></div><strong class="account-state">Active</strong><small>Signed in with Google</small></article>
+        </div>
+        <article class="panel">
+          <div class="panel-head"><div><h2>Your projects</h2><p>Add and manage the products you are creating.</p></div><button class="link" id="addProject2">Add new ＋</button></div>
+          <div class="table-head"><span>PROJECT</span><span>TYPE</span><span>ADDED</span><span>ACTION</span></div>
+          <div id="projects"><div class="loading">Loading your projects…</div></div>
+          <div class="panel-foot"><span id="projectFoot">Loading…</span><span>Synced with your account</span></div>
+        </article>
+        <footer>EMPIRE <span>·</span> Your workspace, your data.</footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modal">
+    <form class="modal" id="projectForm">
+      <button type="button" class="close" id="closeModal" aria-label="Close">×</button>
+      <div class="eyebrow">WORKSPACE SETUP</div><h2 id="modalTitle">Add a project</h2>
+      <p>Save a game, website, app or online service to your workspace.</p>
+      <label>Project name<input id="name" maxlength="100" required placeholder="e.g. My new game"></label>
+      <label>Project URL <span class="optional">(optional)</span><input id="url" type="url" placeholder="https://example.com"></label>
+      <label>Project type<select id="type"><option>Website</option><option>SaaS</option><option>Game</option><option>Mobile app</option><option>Other</option></select></label>
+      <p id="formError" class="error-message" role="alert"></p>
+      <button class="primary submit" id="saveProject" type="submit">Save project →</button>
+    </form>
+  </div>
+  <div id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
